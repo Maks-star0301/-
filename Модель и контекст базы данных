@@ -1,3 +1,4 @@
+//Models/Product.ru
 using System.ComponentModel.DataAnnotations;
 
 namespace MyProject.Models
